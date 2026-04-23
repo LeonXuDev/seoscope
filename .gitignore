@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# pawl - Resumable Step Sequencer
+.pawl/*
+!.pawl/workflows/
+
+# local database (contains API keys)
+/data/
